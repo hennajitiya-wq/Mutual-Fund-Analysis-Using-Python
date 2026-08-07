@@ -86,13 +86,4 @@ The selected stocks are then allocated investment weights using **Inverse Volati
 - Allocate investments using a data-driven approach.
 - Make more informed financial decisions.
 
-**Repository Structure:**
-
-Mutual-Fund-Analysis-Using-Python/
-│
-├── mutual_fund_plan.ipynb          # Jupyter Notebook
-├── nifty50_closing_prices.csv      # Dataset
-├── README.md                       # Project Documentation
-
-
 **Conclusion:** This project demonstrates how Python can be used for financial data analysis and portfolio construction by combining return analysis with risk measurement. It provides a simple yet effective framework for selecting investment opportunities and creating a diversified investment portfolio based on historical market data.
