@@ -5,21 +5,26 @@ The project involves gathering historical fund data, calculating key metrics lik
 
 **Features:**
 
-1. Fetch Mutual Fund Data: 1. Live NAV fetch using APIs (AMFI / Value Research / Custom API)
-                           2. Load historical NAV from CSV / API
-                           3. Automatic data caching
+1. Fetch Mutual Fund Data:
+   1. Live NAV fetch using APIs (AMFI / Value Research / Custom API)
+   2. Load historical NAV from CSV / API
+   3. Automatic data caching
 
-2. Fund Analysis: 1. CAGR (Compound Annual Growth Rate)
-                  2. Rolling Returns (1Y, 3Y, 5Y…)
-                  3. Standard Deviation / Volatility
-                  4. Sharpe Ratio & Risk Adjusted Returns
-                  5. Portfolio returns comparison
+3. Fund Analysis:
+   1. CAGR (Compound Annual Growth Rate)
+   2. Rolling Returns (1Y, 3Y, 5Y…)
+   3. Standard Deviation / Volatility
+   4. Sharpe Ratio & Risk Adjusted Returns
+   5. Portfolio returns comparison
 
-3. Data Visualization: 1. NAV Trend Charts
-                       2. Rolling Return Graphs
-                       3. Risk–Return Scatter Plot
-                       4. Category-wise comparison charts
+5. Data Visualization:
+   1. NAV Trend Charts
+   2. Rolling Return Graphs
+   3. Risk–Return Scatter Plot
+   4. Category-wise comparison charts
 
-4. Data Management: 1. Store downloaded NAVs
-                    2. Export cleaned data to CSV
-                    3. Automatic folder structure creation
+7. Data Management:
+   1. Store downloaded NAVs
+   2. Export cleaned data to CSV
+   3. Automatic folder structure creation
+      
